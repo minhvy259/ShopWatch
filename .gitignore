@@ -1,0 +1,18 @@
+# Build output
+/build/
+/dist/
+
+# NetBeans local/user-specific settings
+/nbproject/private/
+*~
+
+# AI tool config
+/.cursor/
+
+# Local secrets — copy db.properties.example to db.properties and fill in your own credentials
+src/java/db.properties
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*.log

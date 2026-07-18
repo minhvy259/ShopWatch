@@ -1,0 +1,3 @@
+db.url=jdbc:sqlserver://localhost:1433;databaseName=ShopWatchDB;encrypt=false
+db.user=your_sql_server_username
+db.password=your_sql_server_password
